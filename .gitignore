@@ -1,0 +1,19 @@
+# Generated binaries and local packages
+*.exe
+*.dll
+*.pdb
+*.ico
+*.zip
+*.mp4
+*.log
+/bin/
+/obj/
+
+# Test renders and local preferences
+/*.png
+device.txt
+.vs/
+.idea/
+*.user
+Thumbs.db
+Desktop.ini

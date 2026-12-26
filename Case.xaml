@@ -1,0 +1,67 @@
+<Viewbox xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Stretch="Uniform">
+<Canvas Width="384" Height="226">
+  <Canvas.Resources>
+    <LinearGradientBrush x:Key="Rim" StartPoint="0,0" EndPoint="0.15,1">
+      <GradientStop Color="White" Offset="0"/><GradientStop Color="#EFF4FB" Offset=".56"/><GradientStop Color="#A1AFC6" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="Inner" StartPoint="0,0" EndPoint="0,1">
+      <GradientStop Color="#98A8BF" Offset="0"/><GradientStop Color="#DCE4F3" Offset=".54"/><GradientStop Color="#A1B1C7" Offset="1"/>
+    </LinearGradientBrush>
+    <RadialGradientBrush x:Key="Bud" Center=".65,.25" GradientOrigin=".54,.18" RadiusX=".75" RadiusY=".83">
+      <GradientStop Color="#FFFFFF" Offset=".16"/><GradientStop Color="#F9FBFF" Offset=".51"/><GradientStop Color="#DBE2EE" Offset=".74"/><GradientStop Color="#9BAAC1" Offset="1"/>
+    </RadialGradientBrush>
+    <LinearGradientBrush x:Key="Face" StartPoint="0,0" EndPoint="0,1">
+      <GradientStop Color="#DFE6F0" Offset="0"/><GradientStop Color="White" Offset=".07"/><GradientStop Color="#FAFBFE" Offset=".22"/>
+      <GradientStop Color="#F3F6FC" Offset=".62"/><GradientStop Color="#E4EAF4" Offset=".82"/><GradientStop Color="#CAD4E6" Offset=".95"/><GradientStop Color="#B8C4D9" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="Bevel" StartPoint="0,0" EndPoint="1,0">
+      <GradientStop Color="#926E83A7" Offset="0"/><GradientStop Color="#15B9C6DD" Offset=".06"/><GradientStop Color="#80FFFFFF" Offset=".135"/>
+      <GradientStop Color="#00FFFFFF" Offset=".31"/><GradientStop Color="#00FFFFFF" Offset=".69"/><GradientStop Color="#63FFFFFF" Offset=".862"/>
+      <GradientStop Color="#32B9C6DD" Offset=".943"/><GradientStop Color="#947E8FAF" Offset="1"/>
+    </LinearGradientBrush>
+    <PathGeometry x:Key="Body" Figures="M97,110 Q97,106 103,106 L281,106 Q287,106 287,110 L286,149 C285,184 271,200 235,201 L149,201 C113,200 99,184 98,149 Z"/>
+  </Canvas.Resources>
+  <Ellipse Width="360" Height="226" Canvas.Left="12">
+    <Ellipse.Fill><RadialGradientBrush RadiusX=".5" RadiusY=".5"><GradientStop Color="#B2D4E4FF"/><GradientStop Color="#65DCEAFF" Offset=".63"/><GradientStop Color="#00E5EFFF" Offset="1"/></RadialGradientBrush></Ellipse.Fill>
+  </Ellipse>
+  <Ellipse Canvas.Left="72" Canvas.Top="187" Width="240" Height="34">
+    <Ellipse.Fill><RadialGradientBrush><GradientStop Color="#61496793"/><GradientStop Color="#305676AA" Offset=".55"/><GradientStop Color="#005676AA" Offset="1"/></RadialGradientBrush></Ellipse.Fill>
+  </Ellipse>
+  <Path Fill="{StaticResource Rim}" Stroke="#C4D0E1" StrokeThickness=".85" Data="M100 94 C97 88 98 68 100 57 C104 27 125 18 154 18 L230 18 C259 18 280 27 284 57 Q287 81 284 94 Q280 101 271 101 L113 101 Q104 101 100 94Z"/>
+  <Path Fill="{StaticResource Inner}" Data="M106 89 L106 70 Q108 26 154 25 L230 25 Q276 26 278 70 L278 89 Q276 95 266 95 H118 Q108 95 106 89Z"/>
+  <Path Stroke="#F6FAFF" StrokeThickness="1.4" Fill="#4F889BB8" Data="M115 91 C111 52 125 32 153 32 C171 32 181 43 186 55 Q192 64 198 55 C203 43 213 32 231 32 C259 32 273 52 269 91Z"/>
+  <Rectangle Canvas.Left="115" Canvas.Top="86" Width="154" Height="20" RadiusX="6" RadiusY="6" Fill="#7B8CA4"/>
+  <Path Fill="#D5DEED" Stroke="#FDFEFF" StrokeThickness="1.6" Data="M98 108 Q105 91 139 90 H245 Q279 91 286 108 L266 117 H118 Z"/>
+  <Ellipse Canvas.Left="110" Canvas.Top="94" Width="164" Height="21" Fill="#8798B0"/>
+  <Canvas>
+    <Path Fill="{StaticResource Bud}" Data="M152 93 C128 86 139 59 156 57 C174 55 189 81 184 100 L181 110 H150 Z"/>
+    <Path Fill="{StaticResource Bud}" Stroke="#ACB8CA" StrokeThickness=".85" Data="M121 92 C109 71 125 50 146 48 C166 46 178 59 175 76 Q173 89 159 96 L155 110 H128 L130 102 Q124 99 121 92Z"/>
+    <Path Fill="#162234" Data="M143 59 C152 55 163 59 165 65 C167 71 160 73 153 71 C145 69 136 64 143 59Z"/>
+    <Path Stroke="#434E5F" StrokeThickness="1.5" Fill="Transparent" Data="M144 61 Q153 57 162 65"/>
+    <Rectangle Canvas.Left="127" Canvas.Top="77" Width="5" Height="14" RadiusX="2.5" RadiusY="2.5" Fill="#172134" RenderTransformOrigin=".5,.5"><Rectangle.RenderTransform><RotateTransform Angle="-17"/></Rectangle.RenderTransform></Rectangle>
+    <Path Stroke="White" StrokeThickness="2.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M124 71 Q126 63 134 59"/>
+  </Canvas>
+  <Canvas>
+    <Canvas.RenderTransform><MatrixTransform Matrix="-1,0,0,1,384,0"/></Canvas.RenderTransform>
+    <Path Fill="{StaticResource Bud}" Data="M152 93 C128 86 139 59 156 57 C174 55 189 81 184 100 L181 110 H150 Z"/>
+    <Path Fill="{StaticResource Bud}" Stroke="#ACB8CA" StrokeThickness=".85" Data="M121 92 C109 71 125 50 146 48 C166 46 178 59 175 76 Q173 89 159 96 L155 110 H128 L130 102 Q124 99 121 92Z"/>
+    <Path Fill="#162234" Data="M143 59 C152 55 163 59 165 65 C167 71 160 73 153 71 C145 69 136 64 143 59Z"/>
+    <Path Stroke="#434E5F" StrokeThickness="1.5" Fill="Transparent" Data="M144 61 Q153 57 162 65"/>
+    <Rectangle Canvas.Left="127" Canvas.Top="77" Width="5" Height="14" RadiusX="2.5" RadiusY="2.5" Fill="#172134" RenderTransformOrigin=".5,.5"><Rectangle.RenderTransform><RotateTransform Angle="-17"/></Rectangle.RenderTransform></Rectangle>
+    <Path Stroke="White" StrokeThickness="2.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M124 71 Q126 63 134 59"/>
+  </Canvas>
+  <Path Data="{StaticResource Body}" Fill="{StaticResource Face}" Stroke="#B5C3D7" StrokeThickness=".9"/>
+  <Path Data="{StaticResource Body}" Fill="{StaticResource Bevel}"/>
+  <Path Data="M101 108 L283 108" Stroke="#FFFFFF" StrokeThickness="3" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+  <Path Fill="#D8E0EC" Data="M154 107 Q157 114 167 114 L217 114 Q227 114 230 107Z"/>
+  <Path Data="M154 108 L230 108" Stroke="#93A3B9" StrokeThickness="1.3"/>
+  <Ellipse Canvas.Left="188" Canvas.Top="142" Width="8" Height="8" Stroke="#A7B6CD" StrokeThickness="1.2" Fill="White"/>
+  <Canvas x:Name="Tap">
+    <Ellipse Canvas.Left="170" Canvas.Top="124" Width="44" Height="44" Stroke="#6694BCFF" StrokeThickness="1.6" Fill="#09246DFF"/>
+    <Ellipse Canvas.Left="178" Canvas.Top="132" Width="28" Height="28" Stroke="#3678FF" StrokeThickness="1.8"/>
+    <Path Stroke="#4279EE" StrokeThickness="1.5" Data="M215 146 H279 L302 123 H318"/>
+    <Ellipse Canvas.Left="310" Canvas.Top="104" Width="38" Height="38" Fill="#225FE7"/>
+    <TextBlock FontWeight="SemiBold" Foreground="White" FontFamily="Segoe UI" Canvas.Left="310" Canvas.Top="111" TextAlignment="Center" Width="38" FontSize="16" Text="×2"/>
+  </Canvas>
+</Canvas>
+</Viewbox>

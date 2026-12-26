@@ -1,0 +1,70 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="轻连 · AirPods Pro 3" Width="428" Height="610" WindowStartupLocation="CenterScreen"
+    WindowStyle="None" ResizeMode="CanMinimize" Background="#F4F7FC" Foreground="#142039" FontFamily="Segoe UI, Microsoft YaHei UI"
+    UseLayoutRounding="True" TextOptions.TextFormattingMode="Display" Language="zh-CN">
+  <Window.Resources>
+    <Style TargetType="{x:Type Button}">
+      <Setter Property="FontFamily" Value="Segoe UI, Microsoft YaHei UI"/>
+      <Setter Property="FontSize" Value="14"/>
+      <Setter Property="FontWeight" Value="SemiBold"/>
+      <Setter Property="Background" Value="Transparent"/>
+      <Setter Property="BorderBrush" Value="Transparent"/>
+      <Setter Property="Foreground" Value="#235BC8"/>
+      <Setter Property="Padding" Value="8,0"/>
+      <Setter Property="Height" Value="42"/>
+      <Setter Property="Cursor" Value="Hand"/>
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="{x:Type Button}">
+            <Grid>
+              <Border x:Name="Base" Background="{TemplateBinding Background}" BorderThickness="1" BorderBrush="{TemplateBinding BorderBrush}"
+                      Padding="{TemplateBinding Padding}" CornerRadius="13">
+                <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" RecognizesAccessKey="False"/>
+              </Border>
+              <Border x:Name="Veil" CornerRadius="13" IsHitTestVisible="False"/>
+              <Border x:Name="Focus" CornerRadius="13" IsHitTestVisible="False" BorderThickness="2"/>
+            </Grid>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Veil" Property="Background" Value="#1119418D"/></Trigger>
+              <Trigger Property="IsPressed" Value="True"><Setter TargetName="Veil" Property="Background" Value="#25143467"/></Trigger>
+              <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Focus" Property="BorderBrush" Value="#7BA7FF"/></Trigger>
+              <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".48"/></Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+  </Window.Resources>
+  <Viewbox Stretch="Uniform" StretchDirection="DownOnly">
+    <Grid Width="428" Height="610" x:Name="Root">
+      <Grid.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint=".18,1">
+          <GradientStop Color="#F9FBFF"/><GradientStop Color="#ECF3FF" Offset=".37"/><GradientStop Color="#F5F7FB" Offset=".77"/>
+        </LinearGradientBrush>
+      </Grid.Background>
+      <Grid.RowDefinitions><RowDefinition Height="56"/><RowDefinition/></Grid.RowDefinitions>
+      <Grid x:Name="Bar" Background="Transparent">
+        <StackPanel Orientation="Horizontal" Margin="19,0,0,0" VerticalAlignment="Center" HorizontalAlignment="Left">
+          <Image x:Name="Mark" Width="27" Height="27" RenderOptions.BitmapScalingMode="HighQuality"/>
+          <TextBlock FontSize="16" FontWeight="Bold" Text="轻连" Margin="9,0,0,1" VerticalAlignment="Center"/>
+          <TextBlock Foreground="#62718A" Text="AirPods Pro 3" Margin="9,0,0,0" FontSize="13" VerticalAlignment="Center"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Margin="0,0,9,0" VerticalAlignment="Center" HorizontalAlignment="Right">
+          <Button x:Name="Radio" FontWeight="Normal" Height="31" Padding="8,0" ToolTip="打开 Windows 蓝牙设置" Margin="0,0,5,0">
+            <StackPanel Orientation="Horizontal">
+              <Ellipse x:Name="RadioDot" Width="7" Height="7" Fill="#8592A4" Margin="0,1,6,0"/>
+              <TextBlock x:Name="RadioText" FontSize="12" Foreground="#50627F" Text="检查蓝牙"/>
+            </StackPanel>
+          </Button>
+          <Button x:Name="Tray" Height="33" Width="34" ToolTip="最小化到系统托盘" AutomationProperties.Name="最小化到系统托盘">
+            <Path Stroke="#48566B" StrokeThickness="1.2" Data="M1 7 H13" Width="14" Height="14" />
+          </Button>
+          <Button x:Name="Exit" Height="33" Width="34" ToolTip="退出轻连" AutomationProperties.Name="退出轻连">
+            <Path Stroke="#48566B" StrokeThickness="1.35" Data="M2 2 L12 12 M12 2 L2 12" Width="14" Height="14"/>
+          </Button>
+        </StackPanel>
+      </Grid>
+      <Grid Grid.Row="1" x:Name="Page" Margin="26,0,26,22"/>
+    </Grid>
+  </Viewbox>
+</Window>
